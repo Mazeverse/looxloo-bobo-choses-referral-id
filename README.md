@@ -13,3 +13,10 @@ https://looxloo.com/
 ## Deploy
 
 Upload this repository to GitHub and connect it to Cloudflare Pages.
+
+
+## Live URL
+https://looxloo-bobo-choses-referral-id.vercel.app/
+
+## Search Verification
+Naver site verification meta tag has been added to index.html.
